@@ -1,0 +1,80 @@
+[
+  {
+    "title": "Fix empty reports",
+    "number": 1,
+    "url": "https://github.com/example/tools/pull/1",
+    "state": "OPEN",
+    "isDraft": false,
+    "reviewDecision": null,
+    "comments": {
+      "totalCount": 1
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "statusCheckRollup": {
+              "state": "FAILURE"
+            }
+          }
+        }
+      ]
+    },
+    "repository": {
+      "nameWithOwner": "example/tools"
+    },
+    "updatedAt": "2026-10-15T08:00:00Z"
+  },
+  {
+    "title": "Add JSON export",
+    "number": 2,
+    "url": "https://github.com/example/tools/pull/2",
+    "state": "OPEN",
+    "isDraft": false,
+    "reviewDecision": null,
+    "comments": {
+      "totalCount": 2
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "statusCheckRollup": {
+              "state": "SUCCESS"
+            }
+          }
+        }
+      ]
+    },
+    "repository": {
+      "nameWithOwner": "example/tools"
+    },
+    "updatedAt": "2026-10-15T08:00:00Z"
+  },
+  {
+    "title": "Improve setup guide",
+    "number": 3,
+    "url": "https://github.com/example/tools/pull/3",
+    "state": "MERGED",
+    "isDraft": false,
+    "reviewDecision": null,
+    "comments": {
+      "totalCount": 3
+    },
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "statusCheckRollup": {
+              "state": "SUCCESS"
+            }
+          }
+        }
+      ]
+    },
+    "repository": {
+      "nameWithOwner": "example/tools"
+    },
+    "updatedAt": "2026-10-15T08:00:00Z"
+  }
+]
